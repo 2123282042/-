@@ -1,0 +1,22 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/ww/ww_ws/devel/lib/python3/dist-packages",
+        "/home/ww/ur5_ws/devel/lib/python3/dist-packages",
+        "/home/ww/restaurant_ws/devel/lib/python3/dist-packages",
+        "/home/ww/hospital_ws/devel/lib/python3/dist-packages",
+        "/home/ww/arm_ws/devel/lib/python3/dist-packages",
+        "/home/ww/cartographer_ws/install_isolated/lib/python3/dist-packages",
+        "/home/ww/catkin_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/ww/ww_ws/devel/lib/python3/dist-packages",
+        "/home/ww/ur5_ws/devel/lib/python3/dist-packages",
+        "/home/ww/restaurant_ws/devel/lib/python3/dist-packages",
+        "/home/ww/hospital_ws/devel/lib/python3/dist-packages",
+        "/home/ww/arm_ws/devel/lib/python3/dist-packages",
+        "/home/ww/cartographer_ws/install_isolated/lib/python3/dist-packages",
+        "/home/ww/catkin_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ]
+}
