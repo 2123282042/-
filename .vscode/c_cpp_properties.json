@@ -1,0 +1,26 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/ww/ww_ws/devel/include/**",
+        "/home/ww/catkin_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/ww/ww_ws/src/robot_navigation/include/**",
+        "/home/ww/ww_ws/src/simple_local_planner/include/**",
+        "/home/ww/ww_ws/src/smooth_waypoint_planner/include/**",
+        "/home/ww/ww_ws/src/waypoint_editor_ros1/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

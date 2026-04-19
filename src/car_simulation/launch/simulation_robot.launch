@@ -1,0 +1,30 @@
+<launch>
+  <arg name="x_pos" default="0.4"/>
+  <arg name="y_pos" default="0.4"/>
+  <arg name="z_pos" default="0.06"/>
+  <arg name="roll" default="0" />
+  <arg name="pitch" default="0" />
+  <arg name="yaw" default="0" />
+
+  <env name="GAZEBO_MODEL_PATH" value="${GAZEBO_MODEL_PATH}:$(find car_simulation)/models"/>
+  <env name="GAZEBO_RESOURCE_PATH" value="${GAZEBO_RESOURCE_PATH}:$(find car_simulation)/models"/>
+
+  <param name="/use_sim_time" value="true" />  
+  
+  <include file="$(find car_simulation)/launch/gazebo_world.launch"/>
+
+  <param name="robot_description" command="$(find xacro)/xacro --inorder $(find car_description)/urdf/robot_description.urdf.xacro" />
+
+  <!-- 延迟启动，等待 Gazebo 完全就绪 -->
+  <arg name="spawn_delay" default="8.0"/>
+
+  <node pkg="gazebo_ros" type="spawn_model" name="spawn_urdf"
+        args="-urdf -model car_description -x $(arg x_pos) -y $(arg y_pos) -z $(arg z_pos) -R $(arg roll) -P $(arg pitch) -Y $(arg yaw) -param robot_description"
+        respawn="false" output="screen" launch-prefix="bash -c 'sleep $(arg spawn_delay); $0 $@' ">
+    <param name="bond_disable_heartbeat_timeout" value="true"/>
+  </node>
+
+  <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" />
+  
+
+</launch>

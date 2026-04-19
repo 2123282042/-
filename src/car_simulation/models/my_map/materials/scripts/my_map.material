@@ -1,0 +1,14 @@
+material MyGround/my_map
+{
+  receive_shadows off
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture my_map.png
+      }
+    }
+  }
+}

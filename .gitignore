@@ -1,0 +1,9 @@
+build/
+devel/
+logs/
+.catkin_tools/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
